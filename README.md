@@ -2,8 +2,8 @@
 
 > **Backend Engineer (Go) · IoT Platforms · AWS & DevOps**  
 > Kolhapur, Maharashtra, India | Open to relocation & remote  
-> 📧 [akshaymohanmp@gmail.com](mailto:akshaymohanmp@gmail.com) | 📞 +91 85890 06333  
-> 🔗 [LinkedIn](https://linkedin.com/in/akshay-mohan-m-p) | 💻 [GitHub](https://github.com/AkshayMohanMp)
+> 📧 [akshaymohanmp@gmail.com](mailto:akshaymohanmp@gmail.com) | 📞 +91 8589006333  
+> 🔗 [LinkedIn](https://www.linkedin.com/in/akshay-mohan-m-p-b0836a16a) | 💻 [GitHub](https://github.com/AkshayMohanMp)
 
 ---
 

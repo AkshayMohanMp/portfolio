@@ -7,8 +7,8 @@ export const personalInfo = {
   relocationStatus: "Open to relocation & remote",
   email: "akshaymohanmp@gmail.com",
   phone: "+91 85890 06333",
-  linkedin: "https://linkedin.com/in/akshay-mohan-m-p",
-  linkedinHandle: "linkedin.com/in/akshay-mohan-m-p",
+  linkedin: "https://www.linkedin.com/in/akshay-mohan-m-p-b0836a16a",
+  linkedinHandle: "linkedin.com/in/akshay-mohan-m-p-b0836a16a",
   github: "https://github.com/AkshayMohanMp",
   githubHandle: "github.com/AkshayMohanMp",
   summary: `Backend engineer building production systems in Go for industrial IoT and laboratory platforms, and running the cloud infrastructure they live on. Led a complete Express.js-to-Go migration of a multi-tenant platform, and work across edge devices (Raspberry Pi 5), device security (PKI / mTLS / MQTT) and computer-vision data pipelines. Background in biomedical engineering maintaining hospital equipment brings a disciplined habit of building careful, verifiable systems.`,
@@ -444,7 +444,7 @@ export const terminalCommands = {
     "Email:    akshaymohanmp@gmail.com",
     "Phone:    +91 85890 06333",
     "Location: Kolhapur, Maharashtra, India (Open to Relocation & Remote)",
-    "LinkedIn: https://linkedin.com/in/akshay-mohan-m-p",
+    "LinkedIn: https://www.linkedin.com/in/akshay-mohan-m-p-b0836a16a",
     "GitHub:   https://github.com/AkshayMohanMp"
   ]
 };

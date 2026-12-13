@@ -71,7 +71,7 @@ export default function ResumeModal({ isOpen, onClose }) {
             </div>
             <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 text-xs text-[#0084B4] mt-1 font-mono">
               <a href={personalInfo.linkedin} target="_blank" rel="noreferrer" className="hover:underline">
-                linkedin.com/in/akshay-mohan-m-p
+                linkedin.com/in/akshay-mohan-m-p-b0836a16a
               </a>
               <span>•</span>
               <a href={personalInfo.github} target="_blank" rel="noreferrer" className="hover:underline">
